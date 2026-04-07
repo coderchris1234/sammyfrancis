@@ -1,0 +1,132 @@
+.section {
+  padding: 8rem 4rem;
+  background: var(--bg-primary);
+  transition: background-color 0.3s ease;
+}
+
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.inner.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.inner.visible .item {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.header {
+  margin-bottom: 4rem;
+  max-width: 560px;
+}
+
+.label {
+  display: block;
+  font-size: 0.65rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+}
+
+.heading {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 300;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.sub {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* List */
+.list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border);
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 3rem 1fr auto;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  opacity: 0;
+  transform: translateY(15px);
+  transition: opacity 0.5s ease, transform 0.5s ease, padding-left 0.3s ease;
+  cursor: default;
+}
+
+.item:hover {
+  padding-left: 1rem;
+}
+
+.item:hover .index {
+  color: var(--accent);
+}
+
+.item:hover .name {
+  color: var(--accent);
+}
+
+.index {
+  font-family: var(--font-serif);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  transition: color 0.3s ease;
+}
+
+.name {
+  font-family: var(--font-serif);
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  font-weight: 300;
+  color: var(--text-primary);
+  transition: color 0.3s ease;
+}
+
+.category {
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  padding: 0.3rem 0.75rem;
+  white-space: nowrap;
+}
+
+.itemLine {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 5rem 2rem;
+  }
+
+  .item {
+    grid-template-columns: 2.5rem 1fr;
+    gap: 1rem;
+  }
+
+  .category {
+    display: none;
+  }
+
+  .name {
+    font-size: 1.2rem;
+  }
+}
