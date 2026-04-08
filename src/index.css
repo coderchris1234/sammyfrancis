@@ -7,53 +7,53 @@
 :root,
 [data-theme='light'] {
   --bg-primary: #ffffff;
-  --bg-secondary: #f0f4f8;
-  --bg-tertiary: #e4ecf4;
-  --bg-subtle: #f7f9fc;
-  --text-primary: #0d1b2a;
-  --text-secondary: #4a6080;
-  --text-muted: #8fa3b8;
-  --border: rgba(13, 27, 42, 0.1);
-  --border-hover: rgba(26, 86, 160, 0.4);
+  --bg-secondary: #f5f0e8;
+  --bg-tertiary: #ede5d8;
+  --bg-subtle: #faf7f2;
+  --text-primary: #0a0a0a;
+  --text-secondary: #5a4a3a;
+  --text-muted: #9a8a7a;
+  --border: rgba(10, 10, 10, 0.1);
+  --border-hover: rgba(197, 160, 80, 0.5);
   --card-bg: #ffffff;
-  --accent: #1a56a0;
-  --accent-light: #2d6fc4;
-  --accent-text: #ffffff;
+  --accent: #c5a050;
+  --accent-light: #d4b468;
+  --accent-text: #0a0a0a;
 
-  --black: #0d1b2a;
+  --black: #0a0a0a;
   --white: #ffffff;
-  --beige: #e4ecf4;
-  --beige-light: #f0f4f8;
-  --grey: #4a6080;
-  --grey-light: #c8d8e8;
-  --grey-dark: #2a3f55;
+  --beige: #ede5d8;
+  --beige-light: #f5f0e8;
+  --grey: #5a4a3a;
+  --grey-light: #d4c8b8;
+  --grey-dark: #3a2a1a;
 
   --font-serif: 'Cormorant Garamond', Georgia, serif;
   --font-sans: 'Inter', system-ui, sans-serif;
 }
 
 [data-theme='dark'] {
-  --bg-primary: #0d1b2a;
-  --bg-secondary: #112236;
-  --bg-tertiary: #162d45;
-  --bg-subtle: #0f2030;
-  --text-primary: #e8f0f8;
-  --text-secondary: #7a9ab8;
-  --text-muted: #4a6a88;
-  --border: rgba(255, 255, 255, 0.08);
-  --border-hover: rgba(45, 111, 196, 0.4);
-  --card-bg: #112236;
-  --accent: #2d6fc4;
-  --accent-light: #4a8fd8;
-  --accent-text: #ffffff;
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #111008;
+  --bg-tertiary: #1a1608;
+  --bg-subtle: #0f0e06;
+  --text-primary: #f5f0e8;
+  --text-secondary: #a89878;
+  --text-muted: #6a5a4a;
+  --border: rgba(197, 160, 80, 0.12);
+  --border-hover: rgba(197, 160, 80, 0.4);
+  --card-bg: #111008;
+  --accent: #c5a050;
+  --accent-light: #d4b468;
+  --accent-text: #0a0a0a;
 
-  --black: #0d1b2a;
-  --white: #e8f0f8;
-  --beige: #162d45;
-  --beige-light: #112236;
-  --grey: #7a9ab8;
-  --grey-light: #2a4a68;
-  --grey-dark: #a0bcd4;
+  --black: #0a0a0a;
+  --white: #f5f0e8;
+  --beige: #1a1608;
+  --beige-light: #111008;
+  --grey: #a89878;
+  --grey-light: #2a2418;
+  --grey-dark: #c8b898;
 
   --font-serif: 'Cormorant Garamond', Georgia, serif;
   --font-sans: 'Inter', system-ui, sans-serif;
